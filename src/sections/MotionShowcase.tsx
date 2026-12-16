@@ -16,7 +16,6 @@ export const MotionShowcase: React.FC = () => {
           referrerPolicy="no-referrer"
         />
         </div>
-        <div className="showcase-glow" />
       </div>
       <div className="showcase-hint">
         Scroll to rotate perspective
