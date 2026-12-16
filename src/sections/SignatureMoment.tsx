@@ -7,7 +7,9 @@ export const SignatureMoment: React.FC = () => {
       <div className="signature-bg-container">
         <img 
           src={ASSETS.signature} 
-          alt="Signature Moment" 
+          alt="Signature Moment"
+          loading="lazy"
+          decoding="async" 
           className="signature-bg-image"
           referrerPolicy="no-referrer"
         />

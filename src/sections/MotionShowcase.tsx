@@ -11,12 +11,13 @@ export const MotionShowcase: React.FC = () => {
         <div className="showcase-model-container">
           <img 
           src={ASSETS.detail1} 
-          alt="Rotating Bag" 
+          alt="Rotating Bag"
+          loading="lazy"
+          decoding="async" 
           className="showcase-image"
           referrerPolicy="no-referrer"
         />
         </div>
-        <div className="showcase-glow" />
       </div>
       <div className="showcase-hint">
         Scroll to rotate perspective

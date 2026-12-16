@@ -7,9 +7,17 @@
   --color-etain: #DCD0C0;
   --color-alabaster: #F5F5F5;
   --color-bronze: #8C7853;
+  --color-obsidian: #0C0C0C;
+  --color-border-subtle: rgba(12, 12, 12, 0.12);
 }
 
 @layer base {
+  html, body {
+    overflow-x: clip;
+  }
+  html {
+    scroll-padding-top: 5rem;
+  }
   body {
     @apply bg-alabaster text-stone-900 overflow-x-hidden;
     font-family: var(--font-sans);
@@ -17,8 +25,8 @@
 }
 
 /* --- Utilities --- */
-.luxury-gradient {
-  background: linear-gradient(135deg, #DCD0C0 0%, #F5F5F5 100%);
+.luxury-surface {
+  background-color: var(--color-alabaster);
 }
 
 .perspective-1000 {
@@ -37,7 +45,7 @@
 
 /* --- Navigation --- */
 .nav-container {
-  @apply fixed top-0 left-0 w-full z-50 p-8 flex justify-between items-center mix-blend-difference text-white;
+  @apply fixed top-0 left-0 w-full z-50 px-6 md:px-8 py-4 flex justify-between items-center bg-stone-950/90 border-b border-white/10 text-white;
 }
 
 .nav-logo {
@@ -67,7 +75,7 @@
 }
 
 .hero-overlay {
-  @apply absolute inset-0 bg-gradient-to-b from-black/40 via-transparent to-black/60;
+  @apply absolute inset-0 bg-black/55;
 }
 
 .hero-content {
@@ -75,7 +83,7 @@
 }
 
 .hero-title {
-  @apply text-7xl md:text-9xl font-serif mb-6 overflow-hidden flex justify-center gap-4;
+  @apply text-5xl sm:text-7xl md:text-9xl font-serif mb-6 overflow-hidden flex justify-center gap-4;
 }
 
 .hero-subtitle {
@@ -83,7 +91,7 @@
 }
 
 .hero-cta {
-  @apply relative px-12 py-4 border border-white/30 overflow-hidden transition-all hover:border-white;
+  @apply relative px-10 py-3.5 rounded-md border border-white/40 bg-black/40 overflow-hidden transition-colors duration-150 hover:bg-white hover:text-black hover:border-white;
 }
 
 .hero-cta-text {
@@ -91,28 +99,28 @@
 }
 
 .hero-cta-bg {
-  @apply absolute inset-0 bg-white translate-y-full group-hover:translate-y-0 transition-transform duration-500;
+  @apply hidden;
 }
 
 .hero-cta-text-hover {
-  @apply absolute inset-0 z-20 flex items-center justify-center tracking-widest uppercase text-sm text-black opacity-0 group-hover:opacity-100 transition-opacity duration-500;
+  @apply hidden;
 }
 
 /* --- Detail Exploration --- */
 .detail-exploration-section {
-  @apply min-h-screen py-32 px-8 flex flex-col items-center justify-center bg-alabaster;
+  @apply min-h-screen py-20 md:py-28 px-8 flex flex-col items-center justify-center bg-alabaster;
 }
 
 .detail-grid {
-  @apply max-w-7xl w-full grid grid-cols-1 md:grid-cols-2 gap-24 items-center;
+  @apply max-w-7xl w-full grid grid-cols-1 md:grid-cols-2 gap-12 lg:gap-20 items-center;
 }
 
 .detail-image-container {
-  @apply aspect-[3/4] overflow-hidden rounded-sm shadow-2xl;
+  @apply aspect-[3/4] overflow-hidden rounded-lg border border-stone-900/10 shadow-sm;
 }
 
 .detail-image-container-secondary {
-  @apply absolute -bottom-12 -right-12 w-2/3 aspect-square overflow-hidden rounded-sm shadow-2xl border-8 border-alabaster;
+  @apply absolute -bottom-12 -right-12 w-2/3 aspect-square overflow-hidden rounded-lg shadow-sm border-4 border-alabaster;
 }
 
 .detail-content {
@@ -124,7 +132,7 @@
 }
 
 .detail-description {
-  @apply text-lg text-stone-600 font-light leading-relaxed max-w-md;
+  @apply text-lg text-stone-700 font-normal leading-relaxed max-w-md;
 }
 
 .detail-meta {
@@ -172,12 +180,12 @@
 }
 
 .showcase-hint {
-  @apply absolute bottom-20 text-center text-white/50 uppercase tracking-[0.5em] text-xs;
+  @apply absolute bottom-14 text-center text-white/75 uppercase tracking-[0.4em] text-xs;
 }
 
 /* --- Craft Narrative --- */
 .craft-section {
-  @apply min-h-screen py-32 bg-etain flex items-center justify-center;
+  @apply min-h-screen py-20 md:py-28 bg-etain flex items-center justify-center;
 }
 
 .craft-container {
@@ -231,7 +239,7 @@
 }
 
 .carousel-content {
-  @apply absolute bottom-20 left-20 text-white;
+  @apply absolute bottom-8 left-6 md:bottom-12 md:left-12 px-5 py-4 rounded-lg bg-black/55 text-white border border-white/10;
 }
 
 .carousel-title {
@@ -260,7 +268,7 @@
 }
 
 .signature-title {
-  @apply text-7xl md:text-9xl font-serif mb-8 italic;
+  @apply text-5xl sm:text-7xl md:text-9xl font-serif mb-8 italic;
 }
 
 .signature-subtitle {
@@ -272,16 +280,16 @@
 }
 
 .signature-button-primary {
-  @apply px-12 py-4 bg-white text-black tracking-widest uppercase text-xs font-bold hover:bg-etain transition-colors;
+  @apply px-10 py-3.5 rounded-md bg-white text-black tracking-widest uppercase text-xs font-semibold hover:bg-etain transition-colors duration-150;
 }
 
 .signature-button-secondary {
-  @apply px-12 py-4 border border-white/30 text-white tracking-widest uppercase text-xs font-bold hover:border-white transition-colors;
+  @apply px-10 py-3.5 rounded-md border border-white/40 text-white tracking-widest uppercase text-xs font-semibold hover:border-white transition-colors duration-150;
 }
 
 /* --- Footer --- */
 .footer-container {
-  @apply bg-stone-950 text-white/30 py-12 px-8 flex flex-col md:flex-row justify-between items-center text-[10px] tracking-[0.3em] uppercase;
+  @apply bg-stone-950 text-white/65 border-t border-white/10 py-12 px-8 flex flex-col md:flex-row justify-between items-center text-[10px] tracking-[0.3em] uppercase;
 }
 
 .footer-links {
@@ -290,4 +298,18 @@
 
 .footer-link {
   @apply hover:text-white transition-colors;
+}
+
+@layer base {
+  :focus-visible {
+    outline: 2px solid var(--color-bronze);
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
 }
