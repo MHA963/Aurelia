@@ -19,8 +19,8 @@
 }
 
 /* --- Utilities --- */
-.luxury-gradient {
-  background: linear-gradient(135deg, #DCD0C0 0%, #F5F5F5 100%);
+.luxury-surface {
+  background-color: var(--color-alabaster);
 }
 
 .perspective-1000 {
