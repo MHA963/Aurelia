@@ -129,7 +129,7 @@
 }
 
 .detail-description {
-  @apply text-lg text-stone-600 font-light leading-relaxed max-w-md;
+  @apply text-lg text-stone-700 font-normal leading-relaxed max-w-md;
 }
 
 .detail-meta {
