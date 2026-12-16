@@ -7,6 +7,8 @@
   --color-etain: #DCD0C0;
   --color-alabaster: #F5F5F5;
   --color-bronze: #8C7853;
+  --color-obsidian: #0C0C0C;
+  --color-border-subtle: rgba(12, 12, 12, 0.12);
 }
 
 @layer base {
