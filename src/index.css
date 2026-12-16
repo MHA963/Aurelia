@@ -109,7 +109,7 @@
 }
 
 .detail-grid {
-  @apply max-w-7xl w-full grid grid-cols-1 md:grid-cols-2 gap-24 items-center;
+  @apply max-w-7xl w-full grid grid-cols-1 md:grid-cols-2 gap-12 lg:gap-20 items-center;
 }
 
 .detail-image-container {
@@ -236,7 +236,7 @@
 }
 
 .carousel-content {
-  @apply absolute bottom-12 left-12 px-6 py-4 rounded-lg bg-black/55 text-white border border-white/10;
+  @apply absolute bottom-8 left-6 md:bottom-12 md:left-12 px-5 py-4 rounded-lg bg-black/55 text-white border border-white/10;
 }
 
 .carousel-title {
