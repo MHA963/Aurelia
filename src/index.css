@@ -274,11 +274,11 @@
 }
 
 .signature-button-primary {
-  @apply px-12 py-4 bg-white text-black tracking-widest uppercase text-xs font-bold hover:bg-etain transition-colors;
+  @apply px-10 py-3.5 rounded-md bg-white text-black tracking-widest uppercase text-xs font-semibold hover:bg-etain transition-colors duration-150;
 }
 
 .signature-button-secondary {
-  @apply px-12 py-4 border border-white/30 text-white tracking-widest uppercase text-xs font-bold hover:border-white transition-colors;
+  @apply px-10 py-3.5 rounded-md border border-white/40 text-white tracking-widest uppercase text-xs font-semibold hover:border-white transition-colors duration-150;
 }
 
 /* --- Footer --- */
