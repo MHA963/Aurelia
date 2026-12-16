@@ -110,11 +110,11 @@
 }
 
 .detail-image-container {
-  @apply aspect-[3/4] overflow-hidden rounded-sm shadow-2xl;
+  @apply aspect-[3/4] overflow-hidden rounded-lg border border-stone-900/10 shadow-sm;
 }
 
 .detail-image-container-secondary {
-  @apply absolute -bottom-12 -right-12 w-2/3 aspect-square overflow-hidden rounded-sm shadow-2xl border-8 border-alabaster;
+  @apply absolute -bottom-12 -right-12 w-2/3 aspect-square overflow-hidden rounded-lg shadow-sm border-4 border-alabaster;
 }
 
 .detail-content {
