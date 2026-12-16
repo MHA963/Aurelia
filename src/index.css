@@ -80,7 +80,7 @@
 }
 
 .hero-title {
-  @apply text-7xl md:text-9xl font-serif mb-6 overflow-hidden flex justify-center gap-4;
+  @apply text-5xl sm:text-7xl md:text-9xl font-serif mb-6 overflow-hidden flex justify-center gap-4;
 }
 
 .hero-subtitle {
@@ -265,7 +265,7 @@
 }
 
 .signature-title {
-  @apply text-7xl md:text-9xl font-serif mb-8 italic;
+  @apply text-5xl sm:text-7xl md:text-9xl font-serif mb-8 italic;
 }
 
 .signature-subtitle {
