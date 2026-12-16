@@ -85,7 +85,7 @@
 }
 
 .hero-cta {
-  @apply relative px-12 py-4 border border-white/30 overflow-hidden transition-all hover:border-white;
+  @apply relative px-10 py-3.5 rounded-md border border-white/40 bg-black/40 overflow-hidden transition-colors duration-150 hover:bg-white hover:text-black hover:border-white;
 }
 
 .hero-cta-text {
@@ -93,11 +93,11 @@
 }
 
 .hero-cta-bg {
-  @apply absolute inset-0 bg-white translate-y-full group-hover:translate-y-0 transition-transform duration-500;
+  @apply hidden;
 }
 
 .hero-cta-text-hover {
-  @apply absolute inset-0 z-20 flex items-center justify-center tracking-widest uppercase text-sm text-black opacity-0 group-hover:opacity-100 transition-opacity duration-500;
+  @apply hidden;
 }
 
 /* --- Detail Exploration --- */
