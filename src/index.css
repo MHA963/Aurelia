@@ -12,6 +12,9 @@
 }
 
 @layer base {
+  html {
+    scroll-padding-top: 5rem;
+  }
   body {
     @apply bg-alabaster text-stone-900 overflow-x-hidden;
     font-family: var(--font-sans);
