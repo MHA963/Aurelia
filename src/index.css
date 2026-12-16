@@ -105,7 +105,7 @@
 
 /* --- Detail Exploration --- */
 .detail-exploration-section {
-  @apply min-h-screen py-32 px-8 flex flex-col items-center justify-center bg-alabaster;
+  @apply min-h-screen py-20 md:py-28 px-8 flex flex-col items-center justify-center bg-alabaster;
 }
 
 .detail-grid {
@@ -182,7 +182,7 @@
 
 /* --- Craft Narrative --- */
 .craft-section {
-  @apply min-h-screen py-32 bg-etain flex items-center justify-center;
+  @apply min-h-screen py-20 md:py-28 bg-etain flex items-center justify-center;
 }
 
 .craft-container {
