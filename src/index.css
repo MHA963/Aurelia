@@ -233,7 +233,7 @@
 }
 
 .carousel-content {
-  @apply absolute bottom-20 left-20 text-white;
+  @apply absolute bottom-12 left-12 px-6 py-4 rounded-lg bg-black/55 text-white border border-white/10;
 }
 
 .carousel-title {
